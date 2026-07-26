@@ -1,5 +1,3 @@
-Student Placement 
-
 
 SELECT COUNT(*) AS Total_Students
 FROM students;
